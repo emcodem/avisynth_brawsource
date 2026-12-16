@@ -11,3 +11,5 @@ See brawsource.cpp for build instructions, developers will need to download Blac
 My BlackmagicRawAPI.idl file says version(0.1), it is from 2024
 
 Also on Doom 9: https://forum.doom9.org/showthread.php?t=185608
+
+Modern cross Platform Version From ChaosKing: https://github.com/theChaosCoder/vapoursynth-blackmagicraw-source
